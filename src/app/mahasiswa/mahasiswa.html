@@ -1,0 +1,20 @@
+<div class="container mt-4">
+  <h5>{{ nim }} - {{ nama }}</h5>
+
+  <table id="datatable" class="table table-striped">
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Simbol</th>
+        <th>Kurs</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let r of rates; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ r.symbol }}</td>
+        <td>{{ r.value }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
